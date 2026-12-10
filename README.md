@@ -32,7 +32,7 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,bootstrap,nodejs,express,python,flask,sklearn,docker,kubernetes,postgres,mysql,mongodb,prisma,firebase,figma,git,github,vercel&perline=12" />
 </p>
- 
+ /////
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=RedaElhajjami&show_icons=true&hide_border=true" height="150" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=RedaElhajjami&layout=compact&hide_border=true" height="150" />
