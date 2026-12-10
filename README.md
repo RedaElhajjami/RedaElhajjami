@@ -32,4 +32,19 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,bootstrap,nodejs,express,python,flask,sklearn,docker,kubernetes,postgres,mysql,mongodb,prisma,firebase,figma,git,github,vercel&perline=12" />
 </p>
-
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/1-repos-language.svg" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" />
+  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" />
+</p>
+ 
+<!-- 2) Trophees (service public, peut parfois ne rien afficher) -->
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=RedaElhajjami&theme=onedark&no-frame=true&margin-w=10&row=1" />
+</p>
